@@ -1,0 +1,20 @@
+# Keep source files normalized in the repository.
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+README.md text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+
+# Dictionary data is line-oriented but should not be rewritten by Git's
+# automatic end-of-line conversion.
+*.txt -text
+
+# Binary Qt/runtime artifacts.
+*.exe binary
+*.dll binary
+*.qm binary
+*.db binary
+
+# The base dictionary is close to common Git hosting size limits.
+dictionary.db filter=lfs diff=lfs merge=lfs -text

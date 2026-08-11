@@ -1,0 +1,51 @@
+# Visual Studio / CMake / Qt build output
+.vs/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+build/
+dist/
+debug/
+release/
+out/
+*.user
+*.user.*
+*.suo
+*.obj
+*.o
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.d
+*.moc
+*.cpp.autosave
+Makefile
+*.pro.user
+*.pro.user.*
+
+# Windows binaries and Qt deployment/runtime files
+*.exe
+*.dll
+*.pdb
+*.qm
+*.log
+
+# Legacy source data and mutable user overlay
+real_dict.txt
+clean_dict.txt
+user_dictionary.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.state.tmp.db
+
+# Editor and OS metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
